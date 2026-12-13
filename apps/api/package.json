@@ -16,7 +16,7 @@
     "@adem/shared": "0.1.0",
     "@adem/sgi-core": "0.1.0",
     "@fastify/rate-limit": "9.1.0",
-    "@fastify/static": "7.0.4",
+    "@fastify/static": "11.0.0",
     "better-sqlite3": "9.6.0",
     "fastify": "4.28.1"
   },
